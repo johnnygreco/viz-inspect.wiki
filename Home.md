@@ -2,11 +2,21 @@
 
 Use the menu on the right to see examples of the indicated class of objects &rarr;
 
+
+### Object Flags
+- **candy**: Our best sources, that are very likely to be LSB galaxies and make it into our final sample.
+- **galaxy**: Objects that are clearly galaxies, but you have a feeling they are not quite what we want. e.g., they look like high-z HSB spirals or a HSB galaxy that made it through our cuts perhaps due to a bad size measurement. 
+- **outskirts**: Any detection that is due to the outskirts/diffuse light of a (usually) bright galaxy. Often, this will occur in groups of detections (i.e., shredding)
+- **tidal**: Sources that strongly resemble tidal tails, streams, and or shells
+- **cirrus**: Galactic cirrus. We've removed the most egregious patches, but we still have cirrus. These regions almost always have many detection is a small area. The single-band images are very helpful for identifying cirrus fields
+- **junk**: Everything else. These are not single objects and will mostly be blends, image artifacts, and scattered light, and 
+
 ### Some tips
 - When you are unsure about a source, always check the single-band images. 
 - As a last resort, use *hscMap* to inspect a source. Only do this if we might want to keep it. 
 - Use the *Analysis* dropdown menu in *hscMap* to select "SSP Color". Adjust the stretch parameters to make LSB features pop. 
 
 
-### Important Note
-If there is a slam-dunk target that we very badly measure its size/centroid/whatever, flag it as **candy** and make a comment noting that we need to look at this by eye. 
+### Important Notes
+- If there is a slam-dunk target that we very badly measure its size/centroid/whatever, flag it as **candy** and make a comment noting that we need to look at this by eye. 
+- Ultimately, we are most concerned with sources that are flagged as **candy** and **galaxy**, so make sure you are happy with those that you vote in this category!
