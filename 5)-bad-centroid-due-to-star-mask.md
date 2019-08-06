@@ -3,8 +3,8 @@ Sometimes the centroid of our detection is off because the object is very close 
 ![](https://hugs.johnnygreco.space/hugs-25833.png)
 Note: This object would be candy or galaxy if it were isolated.
 
-![](https://hugs.johnnygreco.space/hugs-25361.png)
-Note: This definitely be candy if it were isolated: vote **candy**.
+![](https://hugs.johnnygreco.space/hugs-199.png)
+Note: This object would have made it into our sample if not for the star: vote **candy**.
 
 ![](https://hugs.johnnygreco.space/hugs-25361.png)
 Note: Vote **candy**.
