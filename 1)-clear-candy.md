@@ -1,4 +1,4 @@
-We are only interested in LSB galaxies with r_e > 3^'', but such galaxies span an enormous range in appearance:
+We are only interested in LSB galaxies with r_e > 3'', but such galaxies span an enormous range in appearance:
 
 ![](https://hugs.johnnygreco.space/hugs-53200.png)
 
