@@ -16,7 +16,7 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 - As a last resort, use *hscMap* to inspect the source. Only take the time to do this if we might want to keep it. 
 - Use the *Analysis* dropdown menu in *hscMap* to select "SSP Color". Adjust the stretch parameters to make LSB features pop. 
 
-
 ### Important Notes
-- If there is a slam-dunk target that we very badly measure its size/centroid/whatever, flag it as **candy** and make a comment noting that we need to look at this by eye. 
+- If there is a slam-dunk target for which we very badly measure its size/centroid/whatever, still flag it as **candy** and make a comment noting that we need to look at this target by eye. 
 - Ultimately, we are most concerned with sources that are flagged as **candy** and **galaxy**, so make sure you are happy with those that you vote in this category!
+- We don't have a way for you to change your vote. If you make a mistake, send me the object ID number and your new vote.
