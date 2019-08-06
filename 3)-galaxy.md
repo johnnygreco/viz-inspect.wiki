@@ -3,3 +3,5 @@ Since we are allowing relatively high surface brightnesses into our sample, we h
 ![](https://hugs.johnnygreco.space/hugs-24601.png)
 
 ![](https://hugs.johnnygreco.space/hugs-25001.png)
+
+![](https://hugs.johnnygreco.space/hugs-25011.png)
