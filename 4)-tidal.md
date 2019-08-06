@@ -1,0 +1,1 @@
+Tidal is for objects that resemble shells, streams, and/or tails. 
