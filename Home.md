@@ -9,7 +9,7 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 - **outskirts**: Any detection that is due to the outskirts/diffuse light of a (usually) bright galaxy. Often, this will occur in groups of detections (i.e., shredding).
 - **tidal**: Sources that strongly resemble tidal tails, streams, and or shells.
 - **cirrus**: Galactic cirrus. We've removed the most egregious patches, but we still have cirrus. These regions almost always have many detection is a small area. The single-band images are very helpful for identifying cirrus fields.
-- **junk**: Everything else. These are usually not single objects and will mostly be blends, scattered light, or other image artifacts.
+- **junk**: Everything else. These will mostly be composed of blends, scattered light, or other image artifacts.
 
 ### Some tips
 - When you are unsure about a source, always check the single-band images. 
