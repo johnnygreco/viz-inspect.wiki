@@ -13,10 +13,10 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 
 ### Some tips
 - When you are unsure about a source, always check the single-band images. 
-- As a last resort, use *hscMap* to inspect the source. Only take the time to do this if we might want to keep it. 
-- Use the *Analysis* dropdown menu in *hscMap* to select "SSP Color". Adjust the stretch parameters to make LSB features pop. 
+- As a last resort, use *hscMap* to inspect the source. Only take the time to do this if we might want to keep it; that is, you are on the fence about voting candy or galaxy.  
+- Use the *Analysis* dropdown menu in *hscMap* and select "SSP Color". Adjust the stretch parameters to make LSB features pop. 
 
 ### Important Notes
-- If there is a slam-dunk target for which we very badly measure its size/centroid/whatever, still flag it as **candy** and make a comment noting that we need to look at this target by eye. 
+- If there is a solid target for which we very badly measure its size/centroid/whatever, still flag it as **candy** and make a comment noting that we need to look at this target by eye. My philosophy on the mocks is that if it made it through the cuts, we'd have eyes on it and will keep it---even if the measured parameters are not great (we are going to redo these measurements more carefully on the final sample).
 - Ultimately, we are most concerned with sources that are flagged as **candy** and **galaxy**, so make sure you are happy with those that you vote in this category!
 - We don't have a way for you to change your vote. If you make a mistake, send me the object ID number and your new vote.
