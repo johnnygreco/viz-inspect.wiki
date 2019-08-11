@@ -1,4 +1,6 @@
 Some sources are quite tricky and require hscMap to be make a judgement call. 
 
-![](https://hugs.johnnygreco.space/hugs-124800.png)
-Note: The sharp edges, which are most evident in the single-band images, are a clue that this might be a shell. hscMap reveals a giant shell galaxy nearby. Vote **tidal** for this source. 
+![](https://hugs.johnnygreco.space/hugs-39909.png)
+Note: This is badly blended with a bright galaxy, but it would be candy or galaxy if it was isolated. Vote *galaxy* and comment "bad blend".
+
+![](https://hugs.johnnygreco.space/hugs-39909.png)
