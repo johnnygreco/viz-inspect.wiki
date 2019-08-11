@@ -14,6 +14,8 @@ Note: This is also a very nearby galaxies, but the size is really bad. Vote *can
 This looks like it could be cirrus, but the color and concentration made me check hscMap. It's very clearly a diffuse dwarf. In cases like this, vote *candy* on the detection(s) that are near the center and not way smaller than the source, and comment "shredded".
 
 
+![](https://hugs.johnnygreco.space/hugs-1201.png)
+
 Note: When a tidally interacting system still "looks" like a galaxy, vote *candy*!
 
 
