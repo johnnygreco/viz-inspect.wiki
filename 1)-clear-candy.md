@@ -14,4 +14,6 @@ We are also interested in LSB galaxies that have high central surface brightness
 
 ![](https://hugs.johnnygreco.space/hugs-71228.png)
 
+![](https://hugs.johnnygreco.space/hugs-71455.png)
+
 ![](https://hugs.johnnygreco.space/hugs-29720.png)
