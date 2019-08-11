@@ -5,3 +5,8 @@ Since we are allowing relatively high surface brightnesses into our sample, we h
 ![](https://hugs.johnnygreco.space/hugs-59101.png)
 
 ![](https://hugs.johnnygreco.space/hugs-25011.png)
+
+
+This includes objects that are clearly high-z. For these, please comment "high-z":
+
+![](https://hugs.johnnygreco.space/hugs-25011.png)
