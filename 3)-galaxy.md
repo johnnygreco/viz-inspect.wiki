@@ -9,4 +9,4 @@ Since we are allowing relatively high surface brightnesses into our sample, we h
 
 This includes objects that are clearly high-z. For these, please comment "high-z":
 
-![](https://hugs.johnnygreco.space/hugs-25011.png)
+![](https://hugs.johnnygreco.space/hugs-71609.png)
