@@ -2,6 +2,8 @@
 
 Use the menu on the right to see examples of the indicated class of objects &rarr;
 
+**Your Goal:** Find objects that look like single galaxy detections for galaxies with r_e > 3''. 
+
 
 ### Object Flags
 - **candy**: These are our best sources, which are very likely to be LSB galaxies and make it into our final sample.
