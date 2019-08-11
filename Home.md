@@ -26,6 +26,6 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 - Use the *Analysis* dropdown menu in *hscMap* and select "SSP Color". Adjust the stretch parameters to make LSB features pop. 
 
 ### Important Notes
-- If there is a solid target for which we very badly measure its size/centroid/whatever, still flag it as **candy** and make a comment noting that we need to look at this target by eye. My philosophy on the mocks is that if it made it through the cuts, we'd have eyes on it and will keep it---even if the measured parameters are not so great (we are going to redo these measurements more carefully on the final sample).
+- If there is a solid target for which we very badly measure its size/centroid/whatever, still flag it as **candy** and make a comment noting that we need to look at this target by eye. My philosophy on the mocks is that if it made it through the cuts, we'd have eyes on it and will keep it -- even if the measured parameters are not so great (we are going to redo these measurements more carefully on the final sample).
 - Ultimately, we are most concerned with sources that are flagged as **candy** and **galaxy**, so make sure you are happy with objects that you vote into this category!
 - We don't have a way for you to change your vote. If you make a mistake, send me the object ID number and your new vote.
