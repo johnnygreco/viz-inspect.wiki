@@ -4,7 +4,6 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 
 **Your Goal:** Find objects that look like single galaxy detections for galaxies with r_e > 3''. 
 
-
 ### Object Flags
 - **candy**: These are our best sources, which are very likely to be LSB galaxies and make it into our final sample.
 - **galaxy**: Objects that are clearly galaxies, but you have a feeling are not quite what we are looking for. e.g., they look like high-z HSB spirals or a HSB galaxy that made it through our cuts due to a bad size measurement. 
@@ -28,6 +27,7 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 - Use the *Analysis* dropdown menu in *hscMap* and select "SSP Color". Adjust the stretch parameters to make LSB features pop. 
 
 ### Important Notes
+- When you start a voting session, pick a random page.
 - If there is a solid target for which we very badly measure its size/centroid/whatever, still flag it as **candy** and make a comment noting that we need to look at this target by eye. My philosophy on the mocks is that if it made it through the cuts, we'd have eyes on it and will keep it -- even if the measured parameters are not so great (we are going to redo these measurements more carefully on the final sample).
 - Ultimately, we are most concerned with sources that are flagged as **candy** and **galaxy**, so make sure you are happy with objects that you vote into this category!
 - We don't have a way for you to change your vote. If you make a mistake, send me the object ID number and your new vote.
