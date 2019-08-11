@@ -5,3 +5,5 @@ Note: If you look closely, particularly the single-band images, this is a blend.
 
 ![](https://hugs.johnnygreco.space/hugs-71733.png)
 Note: Tiny background galaxy with bad size estimate. Remember, we are only interested in galaxies with r_e > 3''.
+
+![](https://hugs.johnnygreco.space/hugs-71739.png)
