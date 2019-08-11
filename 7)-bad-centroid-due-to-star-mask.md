@@ -5,12 +5,3 @@ Note: This object would be candy or galaxy if it were isolated.
 
 ![](https://hugs.johnnygreco.space/hugs-39908.png)
 
-![](https://hugs.johnnygreco.space/hugs-25361.png)
-
-![](https://hugs.johnnygreco.space/hugs-20.png)
-Note: There is a chance that this would be in our sample if not for the star, vote **galaxy**.
-
-
-Sometimes, I would vote **junk** or **outskirts**. For example: 
-![](https://hugs.johnnygreco.space/hugs-24411.png)
-Note: In this case, the interesting object is likely mostly covered by the mask, but there's a small source that probably led to the detection. Vote **outskirts**. 
