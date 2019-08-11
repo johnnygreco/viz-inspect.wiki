@@ -5,7 +5,7 @@ Note: These would be easy to miss this---always look at the single-band images. 
 
 
 ![](https://hugs.johnnygreco.space/hugs-71600.png)
-This looks like it could be cirrus, but the color and concentration made me check hscMap. It's very clearly a diffuse dwarf.
+This looks like it could be cirrus, but the color and concentration made me check hscMap. It's very clearly a diffuse dwarf. In cases like this, vote *candy* on the detection(s) that are near the center and not way smaller than the source, and comment "shredded".
 
 
 Note: When a tidally interacting system still "looks" like a galaxy, vote *candy*!
