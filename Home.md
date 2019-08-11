@@ -19,6 +19,7 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 - Strange image artifacts to be reported to the LSST software team.
 - If the centroid is off and the object is near a bright star comment "star mask".
 - If you find a good source whose size measurement is really bad comment "bad size".
+- For great targets that are badly shredded. Comment "shredded" and vote candy. Since it is shredded, multiple detections will/should get voted as candy. However, don't pick ones that are way too small to be the source (e.g., vote SF lumps as junk).
 
 ### Some tips
 - When you are unsure about a source, always check the single-band images. 
