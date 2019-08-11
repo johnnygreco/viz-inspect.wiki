@@ -20,6 +20,7 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 - If the centroid is off and the object is near a bright star comment "star mask".
 - If you find a good source whose size measurement is really bad comment "bad size".
 - For great targets that are badly shredded. Comment "shredded" and vote candy. Since it is shredded, multiple detections will/should get voted as candy. However, don't pick ones that are way too small to be the source (e.g., vote SF lumps as junk).
+- If the source is clearly a very high-z galaxy but is still a clean detection of a r_e > 3'' galaxy, vote *galaxy* and comment "high-z".
 
 ### Some tips
 - When you are unsure about a source, always check the single-band images. 
