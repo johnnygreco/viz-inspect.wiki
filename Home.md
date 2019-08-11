@@ -15,7 +15,7 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 
 
 ### When to make a comments
-- If there is something you find notable (e.g., interacting dwarf galaxies, insane merger, potentially SBF-able, etc...).
+- If there is something you find notable (e.g., interacting dwarf galaxies, insane merger, alien megastructures, potentially SBF-able, etc...).
 - Strange image artifacts to be reported to the LSST software team.
 - If the centroid is off and the object is near a bright star comment "star mask".
 - If you find a good source whose size measurement is really bad comment "bad size".
