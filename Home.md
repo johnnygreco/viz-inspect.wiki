@@ -8,7 +8,7 @@ Use the menu on the right to see examples of the indicated class of objects &rar
 - **candy**: These are our best sources, which are very likely to be LSB galaxies and make it into our final sample.
 - **galaxy**: Objects that are clearly galaxies, but you have a feeling are not quite what we are looking for. e.g., they look like high-z HSB spirals or a HSB galaxy that made it through our cuts due to a bad size measurement. 
 - **outskirts**: Any detection that is due to the outskirts/diffuse light of a (usually) bright galaxy. Often, this will occur in groups of detections (i.e., shredding).
-- **tidal**: Sources that strongly resemble tidal tails, streams, and or shells.
+- **tidal**: Sources that strongly resemble tidal tails, streams, and/or shells.
 - **cirrus**: Galactic cirrus. We've removed the most egregious patches, but we still have cirrus. These regions almost always have many detection is a small area. The single-band images are very helpful for identifying cirrus fields.
 - **junk**: Everything else. These will mostly be composed of blends, scattered light, or other image artifacts.
 
