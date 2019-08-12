@@ -20,5 +20,5 @@ This looks like it could be cirrus, but the color and concentration made me chec
 Note: When a tidally interacting system still "looks" like a galaxy, vote *candy*!
 
 ![](https://hugs.johnnygreco.space/hugs-33057.png)
-Note: Same here: looks like a could be tidal, but also still somewhat resembles a galaxy.
+Note: Same here: looks like a could be tidal, but also still somewhat resembles a galaxy. Leave comment: "bad size"
  
