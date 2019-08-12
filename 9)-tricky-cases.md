@@ -8,3 +8,7 @@ Note: The size is really bad here, but it looks like a very LSB galaxy. Vote *ca
 
 ![](https://hugs.johnnygreco.space/hugs-72610.png)
 Note: It's possible to convince yourself that this one is a real source in hscMap, but it is highly suspect. Vote *candy* with the comment "bad size, suspect".  
+
+
+![](https://hugs.johnnygreco.space/hugs-72826.png)
+Note: Here, the sharp edges that are clear in the single-band images strongly suggest this is tidal, and hscMap confirms. 
